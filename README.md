@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Jerusha Johanna Janetrin
 
 **Data Scientist | ML Engineer | LSTM & Transfer Learning Specialist**  
-*Based in Manchester, UK 🇬🇧 • Open to: UK 🇬🇧 & Sweden 🇸🇪*
+*Based in Manchester, UK 🇬🇧 • Open to: UK 🇬🇧 *
 
 Welcome to my GitHub! I build production ML systems that solve real-world problems.
 
