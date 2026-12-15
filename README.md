@@ -49,7 +49,7 @@ Languages: English (Professional) | Tamil (Native) | Swedish (Intermediate – B
 
 * 📧 Email: [jerushajuliesdaviddass23@gmail.com](mailto:jerushajuliesdaviddass23@gmail.com)
 * 💼 LinkedIn: [linkedin.com/in/jerusha-johanna-janetrin-julies-david-dass-12aa54386](https://www.linkedin.com/in/jerusha-johanna-janetrin-julies-david-dass-12aa54386)
-* 🌐 Portfolio: https://jerushaj.netlify.app
+* 🌐 Portfolio: https://jeruj.netlify.app
 * 📱 Phone: +44 7827 100927
 
 "I build predictive systems and data-driven insights that turn messy, real-world data into decisions."
